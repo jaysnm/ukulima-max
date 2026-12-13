@@ -3,7 +3,7 @@ name = "ukulima-max-backend"
 version = "1.0.0"
 requires-python = ">=3.12"
 dependencies = [
-    "django==6.1",
+    "django==6.1.4",
     "wagtail==8.0",
     "strawberry-graphql[django]==0.324.4",
     "strawberry-graphql-django==0.88.0",
